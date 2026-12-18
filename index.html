@@ -176,6 +176,11 @@ footer{background:#070c18;color:#8f98b3;text-align:center;padding:30px 20px;font
  .row.rev .txt{order:0}.track img{height:420px}
 }
 @media(max-width:960px){
+ html,body{overflow-x:hidden;max-width:100%}
+ section,header{overflow-x:clip}
+ .row{grid-template-columns:minmax(0,1fr)}
+ .txt{min-width:0;text-align:right}
+ .visual{direction:ltr}.chip{direction:rtl}
  .hero .wrap{grid-template-columns:minmax(0,1fr)}
  .visual{width:520px;height:620px;max-width:none;left:50%;margin:-62px 0 -62px -260px;transform:scale(.8);transform-origin:center center}
  .visual.rv.l{transform:translateX(70px) scale(.8)}.visual.rv.l.in{transform:scale(.8)}
